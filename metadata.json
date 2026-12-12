@@ -1,0 +1,6 @@
+{
+  "name": "Airbnb — Everyone’s on the Same Trip",
+  "description": "Independent group travel-planning concept helping friends, couples, families, and solo travellers turn mixed preferences and budgets into clear stay decisions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
